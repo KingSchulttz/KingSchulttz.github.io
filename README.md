@@ -93,7 +93,7 @@
     <div class="sitestitle">
         <h1>Site Pessoal | Bruno Galetti</h1>
         <div>
-            <img src="img/foto_de_rosto_quadrada.jpg"
+            <img src="foto_de_rosto_quadrada.jpg"
                 alt="Minha self na cafeteria da Prati-Donaduzzi, vestindo um casaco azul e vermelho" class="image"
                 width="320">
             <br>
