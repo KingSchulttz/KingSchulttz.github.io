@@ -40,7 +40,7 @@
         }
 
         .block {
-            margin: 24px 24px 96px 96px;
+            margin: 24px 128px 24px 128px;
         }
 
         h2 {
